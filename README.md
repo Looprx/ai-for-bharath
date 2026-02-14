@@ -100,7 +100,8 @@ Healthcare: Protecting sensitive patient records from information theft.
 Rural Development: Shielding vulnerable, newly-digital populations from sophisticated SMS phishing and financial scams.
 
 👥 Team
-[Your Name] - Lead Architect & Developer - APJ Abdul Kalam Technological University (KTU)
+Akhilesh k s - S6 cse(ai) Student - APJ Abdul Kalam Technological University (KTU)
 
 📄 License
+
 This project is licensed under the MIT License - see the LICENSE file for details.
